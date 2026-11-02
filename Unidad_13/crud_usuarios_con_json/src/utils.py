@@ -14,7 +14,7 @@ def validar_nombre(nombre:str):
     Retorna True:False
     """
     # Definir un patron y un str y evaluar con de fullmatch
-    patron = r"[a-zA-Z ]+" # completar
+    patron = r"[a-zA-Z ]+" 
     return bool(re.fullmatch(patron, nombre))
 
 def validar_email(email:str):
@@ -22,5 +22,5 @@ def validar_email(email:str):
     Valida que email sea un correo válido
     Retorna True:False"""
     # Definir un patron y un str y evaluar con de fullmatch
-    patron = r"[a-zA-Z]+@\w+[\.\w]+" # completar
+    patron = r"[a-zA-Z]+@\w+[\.\w]+" 
     return bool(re.fullmatch(patron, email))

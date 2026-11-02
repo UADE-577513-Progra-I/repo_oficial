@@ -1,2 +1,6 @@
 /desarrollo*
-/Unidad_8_9/__pycache__
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.vscode/
