@@ -4,7 +4,7 @@
 # ============================================================
 #
 # Punto de entrada del programa. Se ejecuta con:
-#     python -m recomendador
+#     python -m recomendador.main
 #
 # Coordina los módulos:
 #   storage   -> lee los JSON y escribe el CSV
